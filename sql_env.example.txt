@@ -1,0 +1,15 @@
+# Text-to-SQL Generator — Environment Variables
+# Copy this to .env and fill in your keys
+
+# ── Groq API Key (FREE) ─────────────────────────────────────────────
+# Sign up free at: https://console.groq.com
+# Free tier: 14,400 requests/day
+GROQ_API_KEY=your_groq_api_key_here
+
+# ── Database Path ───────────────────────────────────────────────────
+# Default: creates business_database.db automatically
+DB_PATH=business_database.db
+
+# ── LLM Model ───────────────────────────────────────────────────────
+# Options: llama3-8b-8192 | llama3-70b-8192 | mixtral-8x7b-32768
+LLM_MODEL=llama3-8b-8192
